@@ -2,7 +2,7 @@
 title: "From Fear to Possibilities: My Toastmasters Journey"
 description: "In college, I was the only student who never introduced himself. Years later, I finally did it on a Toastmasters stage, and won Best Speaker. Why I joined Toastmasters as a manager, my two-year Dynamic Leadership commitment, and the story behind my Ice Breaker."
 pubDate: 2026-10-11
-updatedDate: 2026-11-01
+updatedDate: 2026-12-04
 heroImage: "/images/blog/Blog_11/Blog_11_Image.jpg"
 category: "Toastmasters"
 tags: ["Toastmasters", "Public Speaking", "Leadership", "Personal Growth"]
@@ -54,12 +54,13 @@ The choice felt natural. My goals are not only about speaking well on a stage; t
 
 I have also made a commitment to myself. For the next two years, I will dedicate time to learning and to being actively involved with my club: preparing and delivering speeches, taking on meeting roles, evaluating others and supporting fellow members on their own journeys. **Growth comes from consistency, not from one good speech.**
 
-So far, I have delivered my first two speeches on this path:
+So far, I have delivered my first three speeches on this path:
 
 | Project | Speech title | Status |
 | --- | --- | --- |
 | Level 1, Project 1: Ice Breaker | From Fear to Possibilities | Delivered on 15 September 2026 · 🏆 Best Speaker |
 | Level 1, Project 2: Writing a Speech with Purpose | [Run Your Own Race](/blog/run-your-own-race/) | Delivered on 2 October 2026 · 🏆 Best Speaker |
+| Level 1, Project 3: Introduction to Vocal Variety and Body Language | [The Ghost My Mother Still Believes In](/blog/the-ghost-my-mother-still-believes-in/) | Delivered on 3 November 2026 · 🏆 Best Speaker |
 
 This post focuses on the first one, because that is where my Toastmasters journey truly began.
 
