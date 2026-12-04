@@ -86,6 +86,8 @@ const speeches = defineCollection({
   schema: z.object({
     pathwayLevel: z.number().int().min(1).max(5),
     projectNumber: z.number().int().optional(),
+    // For projects with several parts (e.g. Level 1 Project 4); matches `parts` in src/lib/toastmasters.ts
+    part: z.number().int().optional(),
     projectName: z.string(),
     speechTitle: z.string().optional(),
     status: z.enum(['Completed', 'Upcoming']).default('Completed'),
