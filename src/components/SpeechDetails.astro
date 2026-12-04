@@ -15,7 +15,7 @@ const d = speech?.data;
 )}
 {d?.date && (
   <p class="mt-1 text-xs text-ink-500">
-    {`${d.status === 'Completed' ? 'Completed' : 'Scheduled'} ${formatDate(d.date)}${d.eventClub ? ` · ${d.eventClub}` : ''}`}
+    {`${d.status === 'Completed' ? 'Completed on' : 'Scheduled for'} ${formatDate(d.date)}${d.eventClub ? ` · ${d.eventClub}` : ''}`}
   </p>
 )}
 {(d?.award || d?.videoUrl || d?.blogUrl) && (
